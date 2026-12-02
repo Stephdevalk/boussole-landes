@@ -206,6 +206,44 @@ body{font-family:'DM Sans',sans-serif;background:var(--sand);color:var(--text);m
 .rc-btn{flex:1;padding:12px;border-radius:10px;border:1.5px solid #D5D0CA;background:#fff;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:var(--text);cursor:pointer;transition:all .15s;text-align:center}
 .rc-btn:hover{border-color:var(--ocean2);background:var(--ocean-pale)}
 .rc-btn.sel{border-color:var(--ocean);background:var(--ocean);color:#fff}
+
+/* === Habillage premium (déc. 2026), aligné sur les pages communes === */
+:root{--ink:#0B2F37;--gold-soft:#E9D9A8;--line:#E2DBCF}
+.hero-photo{background:#0B2F37 url('https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=2000&q=80') center/cover !important}
+.hero-overlay{background:linear-gradient(180deg,rgba(11,47,55,.55) 0%,rgba(11,47,55,.45) 45%,rgba(11,47,55,.9) 100%)}
+.hero h1{font-weight:600;font-size:clamp(38px,7vw,76px);line-height:1.04;letter-spacing:-.01em}
+.hero h1 em{color:var(--gold-soft);font-weight:400}
+.hero-brand em{color:var(--gold-soft)}
+.hero-logo-img{width:120px;height:120px;border-radius:24px}
+.hero-sub{font-size:clamp(16px,2vw,19px);font-weight:300;color:rgba(255,255,255,.9)}
+.hero-cta{background:var(--gold);color:var(--ink);font-weight:600;box-shadow:0 10px 30px rgba(201,168,76,.35)}
+.hero-tag{background:transparent;border-color:rgba(255,255,255,.35)}
+.hero-stats{gap:56px}
+.stat-num{font-weight:600;font-size:30px}
+.how-section{background:var(--sand);padding:96px 24px 40px}
+.how-eyebrow,.near-eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--gold);margin-bottom:12px}
+.s-title{font-weight:600;font-size:clamp(30px,4.4vw,46px);color:var(--ink);line-height:1.12}
+.s-title em{font-style:italic;font-weight:400;color:var(--ocean)}
+.s-sub{font-size:18px}
+.steps-grid{max-width:1032px;gap:22px;text-align:left}
+.step-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px 28px;border-top:2px solid var(--gold)}
+.step-num{position:static;width:auto;height:auto;background:none;color:var(--gold);font-family:'Playfair Display',serif;font-size:15px;letter-spacing:.08em;display:block;margin-bottom:10px}
+.step-title{font-size:18px;font-weight:600;color:var(--ink);margin-bottom:8px}
+.step-desc{font-size:15px;line-height:1.6}
+.home-near{max-width:1080px;margin:0 auto;padding:56px 24px 0}
+.home-chips{display:flex;flex-wrap:wrap;gap:10px}
+.home-chips a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px;text-decoration:none;color:var(--ink)}
+.home-chips a:hover{border-color:var(--ocean)}
+.home-adv{max-width:1080px;margin:0 auto;padding:84px 24px 96px;display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:center}
+.home-adv img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:22px;box-shadow:0 24px 50px rgba(11,47,55,.18)}
+.home-adv h2{font-family:'Playfair Display',serif;font-weight:600;font-size:clamp(30px,4vw,44px);color:var(--ink);margin:8px 0 14px}
+.home-adv p{color:var(--muted);font-size:17px;line-height:1.7;max-width:560px}
+.home-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.home-btns a{display:inline-flex;padding:15px 26px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:600}
+.home-btns .g{background:var(--gold);color:var(--ink)}.home-btns .l{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.home-social{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:14px}
+.home-social a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+@media(max-width:800px){.home-adv{grid-template-columns:1fr}.home-adv img{max-width:240px}}
 </style>
 
 <!-- Schema.org structured data -->
@@ -250,11 +288,11 @@ body{font-family:'DM Sans',sans-serif;background:var(--sand);color:var(--text);m
 <h1>La Boussole Immobilière des Landes — Trouvez votre commune idéale</h1>
 <p>Vous cherchez à acheter un bien immobilier dans les Landes (département 40) ? Découvrez quelle commune landaise correspond le mieux à votre mode de vie grâce à notre outil gratuit. En 13 questions, notre algorithme analyse 249 communes des Landes et vous recommande les lieux les plus adaptés à vos critères : proximité de l'océan Atlantique, nature, commerces, transports, calme, budget.</p>
 <h2>Communes immobilier Landes analysées</h2>
-<p>Hossegor, Capbreton, Seignosse, Labenne, Soustons, Moliets-et-Maa, Vieux-Boucau-les-Bains, Biscarrosse, Mimizan, Lit-et-Mixe, Dax, Saint-Paul-lès-Dax, Mont-de-Marsan, Morcenx-la-Nouvelle, Hagetmau, Saint-Sever, Tartas, Peyrehorade, Pontonx-sur-l'Adour, Rion-des-Landes, Sabres, Pissos, Labouheyre, Castets, Magescq, Ondres, Tarnos, Saint-Martin-de-Seignanx, Saint-Vincent-de-Tyrosse, Angresse et toutes les communes du département des Landes.</p>
+<p>Hossegor, Capbreton, Seignosse, Labenne, Soustons, Moliets-et-Maa, Vieux-Boucau-les-Bains, Biscarrosse, Mimizan, Lit-et-Mixe, Dax, Saint-Paul-lès-Dax, Hagetmau, Saint-Sever, Peyrehorade, Pontonx-sur-l'Adour, Rion-des-Landes, Sabres, Pissos, Labouheyre, Castets, Magescq, Ondres, Tarnos, Saint-Martin-de-Seignanx, Saint-Vincent-de-Tyrosse, Angresse et toutes les communes du département des Landes.</p>
 <h2>Achat immobilier dans les Landes</h2>
 <p>Prix immobilier dans les Landes : de 1 000 €/m² dans l'Armagnac à plus de 8 500 €/m² à Hossegor. Notre conseiller immobilier Stéphan DE VALK (Dream Immo) vous accompagne dans votre projet d'achat maison, appartement ou terrain dans les Landes.</p>
 <h2>Zones immobilières des Landes</h2>
-<p>Côte Atlantique landaise : Hossegor, Capbreton, Seignosse, Soustons, Biscarrosse, Mimizan. Forêt des Landes : Sabres, Pissos, Labouheyre, Morcenx. Chalosse : Hagetmau, Saint-Sever, Mugron. Armagnac landais : Roquefort, Villeneuve-de-Marsan. Urbain : Dax, Mont-de-Marsan.</p>
+<p>Côte Atlantique landaise : Hossegor, Capbreton, Seignosse, Soustons, Biscarrosse, Mimizan. Forêt des Landes : Sabres, Pissos, Labouheyre, Rion-des-Landes. Chalosse : Hagetmau, Saint-Sever, Mugron. Armagnac landais : Roquefort, Villeneuve-de-Marsan. Urbain : Dax, Saint-Paul-lès-Dax.</p>
 <p>Contact : Stéphan DE VALK, conseiller immobilier Landes — 06 33 03 98 65 — stephan.devalk@dream-immo.com</p>
 </div>
 
@@ -276,8 +314,8 @@ body{font-family:'DM Sans',sans-serif;background:var(--sand);color:var(--text);m
           ⭐ <span id="counterNum">0</span> personnes ont déjà trouvé leur commune idéale
         </span>
       </div>
-      <button class="hero-cta" onclick="startQuiz()">🧭 Commencer le questionnaire</button>
-      <div class="hero-tags"><span class="hero-tag">🌊 Proximité océan</span><span class="hero-tag">🌲 Forêt &amp; nature</span><span class="hero-tag">🏷️ Prix au m²</span><span class="hero-tag">🏡 Cadre de vie</span></div>
+      <button class="hero-cta" onclick="startQuiz()">Commencer le questionnaire →</button>
+      <div class="hero-tags"><span class="hero-tag">Proximité de l'océan</span><span class="hero-tag">Forêt et nature</span><span class="hero-tag">Prix au m²</span><span class="hero-tag">Cadre de vie</span></div>
       <div class="hero-stats">
         <div><span class="stat-num">2 min</span><div class="stat-label">Pour répondre</div></div>
         <div><span class="stat-num">249</span><div class="stat-label">Communes</div></div>
@@ -287,15 +325,25 @@ body{font-family:'DM Sans',sans-serif;background:var(--sand);color:var(--text);m
     <div class="hero-waves"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C180,80 360,0 540,40 C720,80 900,0 1080,40 C1260,80 1350,20 1440,40 L1440,80 L0,80 Z" fill="#F2EDE4"/></svg></div>
   </section>
   <section class="how-section">
-    <h2 class="s-title">Comment ça marche ?</h2>
+    <div class="how-eyebrow">En trois étapes</div><h2 class="s-title">Comment fonctionne <em>la Boussole</em></h2>
     <p class="s-sub">Trois étapes pour trouver votre commune idéale dans les Landes</p>
     <div class="steps-grid">
-      <div class="step-card"><div class="step-num">1</div><div class="step-icon">📝</div><div class="step-title">Répondez au questionnaire</div><p class="step-desc">13 questions sur votre mode de vie, vos priorités, votre budget et votre projet.</p></div>
-      <div class="step-card"><div class="step-num">2</div><div class="step-icon">🧭</div><div class="step-title">L'IA analyse vos critères</div><p class="step-desc">Notre algorithme compare vos réponses avec les scores des 249 communes.</p></div>
-      <div class="step-card"><div class="step-num">3</div><div class="step-icon">🏡</div><div class="step-title">Découvrez votre top 10</div><p class="step-desc">Recevez votre classement personnalisé avec scores et prix au m² détaillés.</p></div>
+      <div class="step-card"><div class="step-num">01</div><div class="step-title">Répondez au questionnaire</div><p class="step-desc">13 questions sur votre mode de vie, vos priorités, votre budget et votre projet.</p></div>
+      <div class="step-card"><div class="step-num">02</div><div class="step-title">L'IA analyse vos critères</div><p class="step-desc">Notre algorithme compare vos réponses avec les scores des 249 communes.</p></div>
+      <div class="step-card"><div class="step-num">03</div><div class="step-title">Découvrez votre top 10</div><p class="step-desc">Recevez votre classement personnalisé avec scores et prix au m² détaillés.</p></div>
     </div>
   </section>
-  <nav aria-label="Communes" style="text-align:center;padding:22px 16px;font-size:14px;color:#6B6B5F">Découvrir une commune : <a href="/rion-des-landes/" style="color:#1B6B7B">Rion-des-Landes</a> · <a href="/saint-paul-les-dax/" style="color:#1B6B7B">Saint-Paul-lès-Dax</a> · <a href="/pontonx-sur-l-adour/" style="color:#1B6B7B">Pontonx-sur-l'Adour</a> · <a href="/gourbera/" style="color:#1B6B7B">Gourbera</a> · <a href="/laluque/" style="color:#1B6B7B">Laluque</a> · <a href="/tethieu/" style="color:#1B6B7B">Téthieu</a> · <a href="/saint-vincent-de-paul/" style="color:#1B6B7B">Saint-Vincent-de-Paul</a> · <a href="/lesgor/" style="color:#1B6B7B">Lesgor</a> · <a href="/beylongue/" style="color:#1B6B7B">Beylongue</a> · <a href="/dax/" style="color:#1B6B7B">Dax</a> · <a href="/villenave/" style="color:#1B6B7B">Villenave</a> · <a href="/taller/" style="color:#1B6B7B">Taller</a> · <a href="/mees/" style="color:#1B6B7B">Mées</a> · <a href="/angoume/" style="color:#1B6B7B">Angoumé</a> · <a href="/morcenx-la-nouvelle/" style="color:#1B6B7B">Morcenx-la-Nouvelle</a> · <a href="/lesperon/" style="color:#1B6B7B">Lesperon</a> · <a href="/carcen-ponson/" style="color:#1B6B7B">Carcen-Ponson</a> · <a href="/begaar/" style="color:#1B6B7B">Bégaar</a> · <a href="/ousse-suzan/" style="color:#1B6B7B">Ousse-Suzan</a> · <a href="/onesse-laharie/" style="color:#1B6B7B">Onesse-Laharie</a> · <a href="/saint-yaguen/" style="color:#1B6B7B">Saint-Yaguen</a> · <a href="/carcares-sainte-croix/" style="color:#1B6B7B">Carcarès-Sainte-Croix</a> · <a href="/arengosse/" style="color:#1B6B7B">Arengosse</a> · <a href="/saint-jean-de-lier/" style="color:#1B6B7B">Saint-Jean-de-Lier</a><br><a href="/stephan-de-valk/" style="color:#1B6B7B">Qui suis-je ? Stéphan De Valk, conseiller immobilier</a></nav>
+  <nav aria-label="Communes" class="home-near"><div class="near-eyebrow">Découvrir une commune</div><div class="home-chips"><a href="/rion-des-landes/">Rion-des-Landes</a><a href="/saint-paul-les-dax/">Saint-Paul-lès-Dax</a><a href="/pontonx-sur-l-adour/">Pontonx-sur-l'Adour</a><a href="/gourbera/">Gourbera</a><a href="/laluque/">Laluque</a><a href="/tethieu/">Téthieu</a><a href="/saint-vincent-de-paul/">Saint-Vincent-de-Paul</a><a href="/lesgor/">Lesgor</a><a href="/beylongue/">Beylongue</a><a href="/dax/">Dax</a><a href="/villenave/">Villenave</a><a href="/taller/">Taller</a><a href="/mees/">Mées</a><a href="/angoume/">Angoumé</a><a href="/carcen-ponson/">Carcen-Ponson</a><a href="/begaar/">Bégaar</a><a href="/ousse-suzan/">Ousse-Suzan</a><a href="/onesse-laharie/">Onesse-Laharie</a><a href="/carcares-sainte-croix/">Carcarès-Sainte-Croix</a><a href="/arengosse/">Arengosse</a><a href="/saint-jean-de-lier/">Saint-Jean-de-Lier</a></div></nav>
+  <section class="home-adv" id="contact">
+    <img src="https://img.netty.immo/dreamimmo/assets/nego/226@222x320.jpg" alt="Stéphan De Valk, conseiller immobilier dans les Landes" loading="lazy">
+    <div>
+      <div class="near-eyebrow">Votre conseiller dans les Landes</div>
+      <h2>Stéphan De Valk</h2>
+      <p>Conseiller immobilier indépendant du réseau Dream Immo, installé à Rion-des-Landes. J'ai créé La Boussole pour aider chacun à trouver la commune landaise qui lui ressemble, puis à y acheter ou y vendre sereinement.</p>
+      <div class="home-btns"><a class="g" href="mailto:stephan.devalk@dream-immo.com?subject=Estimation%20offerte">Demander une estimation offerte</a><a class="l" href="tel:+33633039865">06 33 03 98 65</a></div>
+      <div class="home-social"><a href="/stephan-de-valk/">Qui suis-je ?</a><a href="https://www.google.com/maps?cid=3337016367931725817" rel="noopener">Fiche Google</a><a href="https://www.instagram.com/stephan_devalk_immo/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@stephan_devalk_immo" rel="noopener">TikTok</a><a href="https://www.facebook.com/1235040629683070" rel="noopener">Facebook</a><a href="https://www.linkedin.com/in/st%C3%A9phan-de-valk-a0332814a/" rel="noopener">LinkedIn</a></div>
+    </div>
+  </section>
 </div>
 
 <!-- QUIZ -->
