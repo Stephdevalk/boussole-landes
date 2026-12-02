@@ -1405,9 +1405,8 @@ function initMap(ranked){
     maxZoom:13,
     maxBounds:[[43.0,-2.0],[45.0,1.0]]
   });
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{
-    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>',
-    subdomains:"abcd",
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",{
+    attribution:'Fond de carte © <a href="https://www.esri.com/">Esri</a> et contributeurs',
     maxZoom:13
   }).addTo(mapInstance);
 
