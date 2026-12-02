@@ -243,17 +243,6 @@ body{font-family:'DM Sans',sans-serif;background:var(--sand);color:var(--text);m
 .home-btns .g{background:var(--gold);color:var(--ink)}.home-btns .l{background:#fff;border:1px solid var(--line);color:var(--ink)}
 .home-social{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:14px}
 .home-social a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
-.home-zones{max-width:1080px;margin:0 auto;padding:72px 24px 8px}
-.home-zones .s-title{margin-bottom:14px}
-.zones-intro{color:var(--muted);font-size:17px;line-height:1.7;max-width:720px;margin-bottom:34px}
-.zones-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.zone-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 24px}
-.zone-card h3{font-family:'Playfair Display',serif;font-weight:600;font-size:21px;color:var(--ink);margin:0 0 8px}
-.zone-card p{font-size:15px;line-height:1.6;color:var(--muted);margin:0 0 12px}
-.zone-towns span{white-space:nowrap}
-.zone-card .zone-towns{font-size:13px;line-height:1.6;color:var(--ocean);font-weight:500;margin:0}
-@media(max-width:900px){.zones-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.zones-grid{grid-template-columns:1fr}}
 @media(max-width:800px){.home-adv{grid-template-columns:1fr}.home-adv img{max-width:240px}}
 </style>
 
@@ -294,6 +283,20 @@ body{font-family:'DM Sans',sans-serif;background:var(--sand);color:var(--text);m
 </script>
 </head>
 <body>
+<!-- Contenu SEO indexable par Google -->
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap" aria-hidden="true">
+<h1>La Boussole Immobilière des Landes — Trouvez votre commune idéale</h1>
+<p>Vous cherchez à acheter un bien immobilier dans les Landes (département 40) ? Découvrez quelle commune landaise correspond le mieux à votre mode de vie grâce à notre outil gratuit. En 13 questions, notre algorithme analyse 249 communes des Landes et vous recommande les lieux les plus adaptés à vos critères : proximité de l'océan Atlantique, nature, commerces, transports, calme, budget.</p>
+<h2>Communes immobilier Landes analysées</h2>
+<p>Hossegor, Capbreton, Seignosse, Labenne, Soustons, Moliets-et-Maa, Vieux-Boucau-les-Bains, Biscarrosse, Mimizan, Lit-et-Mixe, Dax, Saint-Paul-lès-Dax, Hagetmau, Saint-Sever, Peyrehorade, Pontonx-sur-l'Adour, Rion-des-Landes, Sabres, Pissos, Labouheyre, Castets, Magescq, Ondres, Tarnos, Saint-Martin-de-Seignanx, Saint-Vincent-de-Tyrosse, Angresse et toutes les communes du département des Landes.</p>
+<h2>Achat immobilier dans les Landes</h2>
+<p>Prix immobilier dans les Landes : de 1 000 €/m² dans l'Armagnac à plus de 8 500 €/m² à Hossegor. Notre conseiller immobilier Stéphan DE VALK (Dream Immo) vous accompagne dans votre projet d'achat maison, appartement ou terrain dans les Landes.</p>
+<h2>Zones immobilières des Landes</h2>
+<p>Côte Atlantique landaise : Hossegor, Capbreton, Seignosse, Soustons, Biscarrosse, Mimizan. Forêt des Landes : Sabres, Pissos, Labouheyre, Rion-des-Landes. Chalosse : Hagetmau, Saint-Sever, Mugron. Armagnac landais : Roquefort, Villeneuve-de-Marsan. Urbain : Dax, Saint-Paul-lès-Dax.</p>
+<p>Contact : Stéphan DE VALK, conseiller immobilier Landes — 06 33 03 98 65 — stephan.devalk@dream-immo.com</p>
+</div>
+
+
 <!-- HERO -->
 <div id="heroSection">
   <section class="hero">
@@ -328,17 +331,6 @@ body{font-family:'DM Sans',sans-serif;background:var(--sand);color:var(--text);m
       <div class="step-card"><div class="step-num">01</div><div class="step-title">Répondez au questionnaire</div><p class="step-desc">13 questions sur votre mode de vie, vos priorités, votre budget et votre projet.</p></div>
       <div class="step-card"><div class="step-num">02</div><div class="step-title">L'IA analyse vos critères</div><p class="step-desc">Notre algorithme compare vos réponses avec les scores des 249 communes.</p></div>
       <div class="step-card"><div class="step-num">03</div><div class="step-title">Découvrez votre top 10</div><p class="step-desc">Recevez votre classement personnalisé avec scores et prix au m² détaillés.</p></div>
-    </div>
-  </section>
-  <section class="home-zones" aria-labelledby="zones-title">
-    <div class="near-eyebrow">Immobilier dans les Landes</div>
-    <h2 class="s-title" id="zones-title">Quatre visages <em>des Landes</em></h2>
-    <p class="zones-intro">Acheter dans les Landes, c'est d'abord choisir un cadre de vie. Océan, pins, villes thermales ou collines du sud : la Boussole compare les 249 communes du département selon vos priorités, et Stéphan De Valk (Dream Immo) vous accompagne ensuite pour acheter ou vendre une maison, un appartement ou un terrain.</p>
-    <div class="zones-grid">
-      <div class="zone-card"><h3>Côte atlantique</h3><p>Plages, surf et lacs, avec des villages très recherchés toute l'année.</p><p class="zone-towns"><span>Hossegor</span> · <span>Capbreton</span> · <span>Seignosse</span> · <span>Labenne</span> · <span>Soustons</span> · <span>Moliets-et-Maa</span> · <span>Vieux-Boucau</span> · <span>Biscarrosse</span> · <span>Mimizan</span></p></div>
-      <div class="zone-card"><h3>Forêt des Landes</h3><p>Le calme des pins, de grands terrains et des budgets plus doux.</p><p class="zone-towns"><span>Rion-des-Landes</span> · <span>Castets</span> · <span>Laluque</span> · <span>Lesgor</span> · <span>Beylongue</span> · <span>Sabres</span> · <span>Pissos</span> · <span>Labouheyre</span></p></div>
-      <div class="zone-card"><h3>Dax et l'Adour</h3><p>Commerces, santé, gare TGV et bords de l'Adour, à deux pas de tout.</p><p class="zone-towns"><span>Dax</span> · <span>Saint-Paul-lès-Dax</span> · <span>Saint-Vincent-de-Paul</span> · <span>Pontonx-sur-l'Adour</span> · <span>Tercis-les-Bains</span> · <span>Peyrehorade</span></p></div>
-      <div class="zone-card"><h3>Chalosse et Armagnac</h3><p>Collines, bastides et vignes, pour une vie au rythme du terroir.</p><p class="zone-towns"><span>Hagetmau</span> · <span>Saint-Sever</span> · <span>Mugron</span> · <span>Amou</span> · <span>Roquefort</span> · <span>Villeneuve-de-Marsan</span></p></div>
     </div>
   </section>
   <nav aria-label="Communes" class="home-near"><div class="near-eyebrow">Découvrir une commune</div><div class="home-chips"><a href="/rion-des-landes/">Rion-des-Landes</a><a href="/saint-paul-les-dax/">Saint-Paul-lès-Dax</a><a href="/pontonx-sur-l-adour/">Pontonx-sur-l'Adour</a><a href="/gourbera/">Gourbera</a><a href="/laluque/">Laluque</a><a href="/tethieu/">Téthieu</a><a href="/saint-vincent-de-paul/">Saint-Vincent-de-Paul</a><a href="/lesgor/">Lesgor</a><a href="/beylongue/">Beylongue</a><a href="/dax/">Dax</a><a href="/villenave/">Villenave</a><a href="/taller/">Taller</a><a href="/mees/">Mées</a><a href="/angoume/">Angoumé</a><a href="/carcen-ponson/">Carcen-Ponson</a><a href="/begaar/">Bégaar</a><a href="/ousse-suzan/">Ousse-Suzan</a><a href="/onesse-laharie/">Onesse-Laharie</a><a href="/carcares-sainte-croix/">Carcarès-Sainte-Croix</a><a href="/arengosse/">Arengosse</a><a href="/saint-jean-de-lier/">Saint-Jean-de-Lier</a></div></nav>
@@ -1405,8 +1397,9 @@ function initMap(ranked){
     maxZoom:13,
     maxBounds:[[43.0,-2.0],[45.0,1.0]]
   });
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",{
-    attribution:'Fond de carte © <a href="https://www.esri.com/">Esri</a> et contributeurs',
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{
+    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>',
+    subdomains:"abcd",
     maxZoom:13
   }).addTo(mapInstance);
 
