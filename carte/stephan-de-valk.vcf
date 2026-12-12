@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:De Valk;Stéphan;;;
+FN:Stéphan De Valk
+ORG:Dream Immo
+TITLE:Conseiller immobilier
+TEL;TYPE=CELL,VOICE:+33 6 33 03 98 65
+TEL;TYPE=WORK,VOICE:+33 9 78 80 43 43
+EMAIL;TYPE=INTERNET,WORK:stephan.devalk@dream-immo.com
+ADR;TYPE=WORK:;;48 avenue du 8 Mai 1945;Bayonne;;64100;France
+URL:https://boussole-landes.fr/carte/
+URL:https://boussole-landes.fr/estimation/
+NOTE:Conseiller immobilier dans les Landes (Rion-des-Landes, Dax, Saint-Paul-lès-Dax, Pontonx-sur-l'Adour). Estimation offerte : boussole-landes.fr/estimation
+PHOTO;VALUE=URI:https://img.netty.immo/dreamimmo/assets/nego/226@222x320.jpg
+END:VCARD
