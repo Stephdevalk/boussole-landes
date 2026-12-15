@@ -183,6 +183,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://boussole-landes.fr/tartas/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://boussole-landes.fr/stephan-de-valk/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
