@@ -207,6 +207,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://boussole-landes.fr/louer/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://boussole-landes.fr/stephan-de-valk/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
